@@ -1,1 +1,1 @@
-Welcome to the miscellaneous_4_dev_testing wiki!
+1. [Chrome developer tools(f12) could not capture post request body(Chome F12抓包无法获得POST请求的请求体)](https://github.com/ZhilinYang/miscellaneous_4_dev_testing/wiki/Chrome-developer-tools(f12)-could-not-capture-post-request-body(Chome-F12%E6%8A%93%E5%8C%85%E6%97%A0%E6%B3%95%E8%8E%B7%E5%BE%97POST%E8%AF%B7%E6%B1%82%E7%9A%84%E8%AF%B7%E6%B1%82%E4%BD%93))
